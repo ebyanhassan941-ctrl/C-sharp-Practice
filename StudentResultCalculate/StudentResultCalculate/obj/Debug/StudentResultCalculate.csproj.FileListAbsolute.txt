@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\bin\Debug\StudentResultCalculate.exe.config
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\bin\Debug\StudentResultCalculate.exe
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\bin\Debug\StudentResultCalculate.pdb
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.Form1.resources
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.Properties.Resources.resources
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.csproj.GenerateResource.cache
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.exe
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.pdb
+C:\Users\hp\Documents\c# programming1\StudentResultCalculate\StudentResultCalculate\obj\Debug\StudentResultCalculate.exe.config
