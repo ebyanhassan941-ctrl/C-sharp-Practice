@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Home Assingment", "Home Assingment\Home Assingment.csproj", "{552C07D4-9778-483A-A107-536B5642AFDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{552C07D4-9778-483A-A107-536B5642AFDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{552C07D4-9778-483A-A107-536B5642AFDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{552C07D4-9778-483A-A107-536B5642AFDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{552C07D4-9778-483A-A107-536B5642AFDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {257BE522-15CA-4690-A956-4073B55EDDF6}
+	EndGlobalSection
+EndGlobal

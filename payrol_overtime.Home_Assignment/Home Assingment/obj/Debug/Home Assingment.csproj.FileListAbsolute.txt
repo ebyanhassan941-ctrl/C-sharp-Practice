@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\bin\Debug\Home Assingment.exe.config
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\bin\Debug\Home Assingment.exe
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\bin\Debug\Home Assingment.pdb
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home Assingment.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home_Assingment.Form1.resources
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home_Assingment.Properties.Resources.resources
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home Assingment.csproj.GenerateResource.cache
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home Assingment.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home Assingment.exe
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home Assingment.pdb
+C:\Users\hp\Documents\c# programming1\Home Assingment\Home Assingment\obj\Debug\Home Assingment.exe.config
