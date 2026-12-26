@@ -1,97 +1,47 @@
 # SqlCommandBuilder
 
-`SqlCommandBuilder` waa class .NET ah oo si toos ah u sameeya amarrada `INSERT`, `UPDATE` iyo `DELETE` ee `SqlDataAdapter`, isagoo ka duulaya `SelectCommand`-kaaga.
+`SqlCommandBuilder` is a .NET class that automatically generates `INSERT`, `UPDATE` and `DELETE` commands for a `SqlDataAdapter`, based on your `SelectCommand`.
 
-## Shuruudaha
+## Requirements
 
 - SQL Server
-- Xirmada `Microsoft.Data.SqlClient`
+- The `Microsoft.Data.SqlClient` package
 
 ```bash
 dotnet add package Microsoft.Data.SqlClient
 ```
 
-- `SelectCommand` waa inuu ka akhriyaa **hal table** oo keliya.
-- Natiijadu waa inay ku jirtaa **primary key** ama column **unique** ah.
+- `SelectCommand` must read from **one table** only.
+- The result must include a **primary key** or **unique** column.
 
-## Tusaale
+## Key members
 
-```csharp
-using System.Data;
-using Microsoft.Data.SqlClient;
-
-var connectionString = Environment.GetEnvironmentVariable("DB_CONNECTION");
-
-using var connection = new SqlConnection(connectionString);
-using var adapter = new SqlDataAdapter(
-    "SELECT Id, Name, Email FROM dbo.Students", connection);
-using var builder = new SqlCommandBuilder(adapter);
-
-var table = new DataTable();
-adapter.Fill(table);
-
-// Ku dar saf cusub (Id waa identity)
-var row = table.NewRow();
-row["Name"] = "Aamina";
-row["Email"] = "aamina@example.com";
-table.Rows.Add(row);
-
-// Wax ka beddel safka koowaad
-if (table.Rows.Count > 1)
-    table.Rows[0]["Name"] = "Cali";
-
-// U dir isbeddellada database-ka
-int affected = adapter.Update(table);
-Console.WriteLine($"{affected} saf ayaa la cusboonaysiiyay.");
-```
-
-Si aad saf u tirtirto, isticmaal `table.Rows[0].Delete();` kadibna `adapter.Update(table);`.
-
-## Arag amarrada la sameeyay
-
-```csharp
-Console.WriteLine(builder.GetInsertCommand().CommandText);
-Console.WriteLine(builder.GetUpdateCommand().CommandText);
-Console.WriteLine(builder.GetDeleteCommand().CommandText);
-```
-
-## Xubnaha muhiimka ah
-
-| Xubin | Shaqada |
+| Member | Purpose |
 |---|---|
-| `ConflictOption` | Sida loo ogaado in qof kale beddelay safka |
-| `SetAllValues` | In `UPDATE` uu qoro dhammaan columns-ka ama kuwa isbeddelay |
-| `QuotePrefix` / `QuoteSuffix` | Calaamadaha magacyada, sida `[` iyo `]` |
-| `RefreshSchema()` | Dib u akhri schema-ga markaad beddesho `SelectCommand` |
-| `DeriveParameters(cmd)` | Soo saar parameters-ka stored procedure |
+| `ConflictOption` | How changes made by other users are detected |
+| `SetAllValues` | Whether `UPDATE` writes all columns or only changed ones |
+| `QuotePrefix` / `QuoteSuffix` | Identifier quoting characters, such as `[` and `]` |
+| `RefreshSchema()` | Re-reads the schema after you change `SelectCommand` |
+| `DeriveParameters(cmd)` | Loads a stored procedure's parameters |
 
-## Isku dhaca xogta (concurrency)
+## Concurrency
 
-Haddii safka la beddelay ama la tirtiray kadib markaad akhriday, `Update` wuxuu tuuraa `DBConcurrencyException`.
+If a row was changed or deleted after you read it, `Update` throws `DBConcurrencyException`.
 
 ```csharp
 builder.ConflictOption = ConflictOption.CompareAllSearchableValues; // default
 
-try
-{
-    adapter.Update(table);
-}
-catch (DBConcurrencyException)
-{
-    Console.WriteLine("Xogta qof kale ayaa beddelay. Dib u soo akhri.");
-}
-```
 
-Ikhtiyaarada kale waa `CompareRowVersion` (wuxuu u baahan yahay column `rowversion`) iyo `OverwriteChanges` (wuxuu dul qoraa isbeddelka dadka kale).
+The other options are `CompareRowVersion` (requires a `rowversion` column) and `OverwriteChanges` (overwrites other users' changes).
 
-## Xaddidaadaha
+## Limitations
 
-- Ma taageero `JOIN` ama xog ka timid tables badan.
-- Si toos ah dib uguma soo celiyo qiimaha identity ee safka cusub.
-- Waxay samaysaa query dheeraad ah oo lagu akhriyo schema-ga.
-- Haddii aad u baahan tahay logic adag ama waxqabad sare, qor amarradaada ama isticmaal stored procedures.
+- No support for `JOIN`s or data from multiple tables.
+- New identity values are not returned to the row automatically.
+- It runs an extra query to read the schema.
+- For complex logic or high performance, write your own commands or use stored procedures.
 
-## Amniga
+## Security
 
-- Ha ku qorin password-ka koodhka dhexdiisa.
-- Ha ku darin input-ka isticmaalaha qoraalka SQL; isticmaal parameters.
+- Do not hard-code passwords.
+- Never concatenate user input into SQL text; use parameters.
