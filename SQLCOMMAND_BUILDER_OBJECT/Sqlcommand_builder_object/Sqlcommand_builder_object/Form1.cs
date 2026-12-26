@@ -21,7 +21,6 @@ namespace Sqlcommand_builder_object
         SqlDataAdapter da;
         DataSet ds;
         SqlCommandBuilder builder;
-        SqlConnection connectionString = new SqlConnection(@"Data Source=.\SQLEXPRESS;Initial Catalog=just_schools;Integrated Security=True;TrustServerCertificate=True");
         public Form1()
         {
             InitializeComponent();
@@ -60,25 +59,8 @@ namespace Sqlcommand_builder_object
             da.Fill(ds, "ardayda");
         }
 
-        private void bttnDelete_Click(object sender, EventArgs e)
+        private void bttnUpdate_Click(object sender, EventArgs e)
         {
-            SqlCommand cmd4 = new SqlCommand();
-
-            cmd4.Connection = connectionString;
-            cmd4.CommandText = "DELETE FROM ardayda WHERE stdID=@stdID";
-
-            cmd4.Parameters.AddWithValue("@stdID", 101);
-            con.Open();
-            cmd4.ExecuteNonQuery();
-            MessageBox.Show("Student Deleted");
-
-            con.Close();
-        }
-
-        private void bttnUpdate_Click_1(object sender, EventArgs e)
-        {
-            SqlCommand cmd4 = new SqlCommand();
-            cmd4.Connection = con;
             ds.Tables.Clear();
 
             da.Fill(ds, "ardayda");
@@ -86,11 +68,20 @@ namespace Sqlcommand_builder_object
             dgvStudents.DataSource = ds.Tables["ardayda"];
         }
 
-        private void bttnRead_Click(object sender, EventArgs e)
+        private void bttnDelete_Click(object sender, EventArgs e)
         {
-            ds = new DataSet();
-            da.Fill(ds, "ardayda");
-            dgvStudents.DataSource = ds.Tables["ardayda"];
+            con.Open();
+            SqlCommand cmd4 = new SqlCommand();
+
+            cmd4.Connection = con;
+            cmd4.CommandText = "DELETE FROM ardayda WHERE stdID=@stdID";
+
+            cmd4.Parameters.AddWithValue("@stdID", txtID.Text);
+
+            cmd4.ExecuteNonQuery();
+
+            Console.WriteLine("Student Deleted");
+            con.Close();
         }
     }
 }

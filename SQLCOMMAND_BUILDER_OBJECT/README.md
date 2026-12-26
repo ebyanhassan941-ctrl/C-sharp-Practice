@@ -1,54 +1,97 @@
-# README: SqlCommand and SqlCommandBuilder Objects in C#
+# SqlCommandBuilder
 
-## 1. Introduction
-In C#, ADO.NET provides different objects that allow applications to communicate with SQL Server databases. Two important objects are SqlCommand and SqlCommandBuilder.
+`SqlCommandBuilder` waa class .NET ah oo si toos ah u sameeya amarrada `INSERT`, `UPDATE` iyo `DELETE` ee `SqlDataAdapter`, isagoo ka duulaya `SelectCommand`-kaaga.
 
-These objects help developers execute SQL statements, retrieve data, insert records, update records, and delete records from a database.
+## Shuruudaha
 
-## 2. SqlCommand Object
-SqlCommand is an ADO.NET object used to execute SQL queries and commands against a SQL Server database.
+- SQL Server
+- Xirmada `Microsoft.Data.SqlClient`
 
-### Main Functions
-- INSERT: Adds new records to a database.
-- UPDATE: Modifies existing records.
-- DELETE: Removes records from a database.
-- SELECT: Retrieves data from a database.
+```bash
+dotnet add package Microsoft.Data.SqlClient
+```
 
-### Important Methods
-- ExecuteNonQuery(): Executes INSERT, UPDATE, and DELETE statements.
-- ExecuteReader(): Retrieves multiple rows of data.
-- ExecuteScalar(): Returns a single value.
+- `SelectCommand` waa inuu ka akhriyaa **hal table** oo keliya.
+- Natiijadu waa inay ku jirtaa **primary key** ama column **unique** ah.
 
-## 3. SqlCommandBuilder Object
-SqlCommandBuilder is an ADO.NET class that automatically generates SQL INSERT, UPDATE, and DELETE commands for a SqlDataAdapter.
+## Tusaale
 
-It reduces the amount of SQL code developers need to write when updating database records through a DataTable.
+```csharp
+using System.Data;
+using Microsoft.Data.SqlClient;
 
-### Main Functions
-- Automatically generates INSERT commands.
-- Automatically generates UPDATE commands.
-- Automatically generates DELETE commands.
-- Works with SqlDataAdapter.
-- Requires a primary key or unique key for reliable update and delete operations.
+var connectionString = Environment.GetEnvironmentVariable("DB_CONNECTION");
 
-## 4. Difference Between SqlCommand and SqlCommandBuilder
+using var connection = new SqlConnection(connectionString);
+using var adapter = new SqlDataAdapter(
+    "SELECT Id, Name, Email FROM dbo.Students", connection);
+using var builder = new SqlCommandBuilder(adapter);
 
-| SqlCommand | SqlCommandBuilder |
+var table = new DataTable();
+adapter.Fill(table);
+
+// Ku dar saf cusub (Id waa identity)
+var row = table.NewRow();
+row["Name"] = "Aamina";
+row["Email"] = "aamina@example.com";
+table.Rows.Add(row);
+
+// Wax ka beddel safka koowaad
+if (table.Rows.Count > 1)
+    table.Rows[0]["Name"] = "Cali";
+
+// U dir isbeddellada database-ka
+int affected = adapter.Update(table);
+Console.WriteLine($"{affected} saf ayaa la cusboonaysiiyay.");
+```
+
+Si aad saf u tirtirto, isticmaal `table.Rows[0].Delete();` kadibna `adapter.Update(table);`.
+
+## Arag amarrada la sameeyay
+
+```csharp
+Console.WriteLine(builder.GetInsertCommand().CommandText);
+Console.WriteLine(builder.GetUpdateCommand().CommandText);
+Console.WriteLine(builder.GetDeleteCommand().CommandText);
+```
+
+## Xubnaha muhiimka ah
+
+| Xubin | Shaqada |
 |---|---|
-| Executes SQL commands. | Generates SQL commands automatically. |
-| Developer writes SQL statements. | Generates INSERT, UPDATE and DELETE commands. |
-| Can execute SELECT queries. | Works with SqlDataAdapter. |
-| Uses ExecuteNonQuery, ExecuteReader and ExecuteScalar. | Uses automatically generated adapter commands. |
+| `ConflictOption` | Sida loo ogaado in qof kale beddelay safka |
+| `SetAllValues` | In `UPDATE` uu qoro dhammaan columns-ka ama kuwa isbeddelay |
+| `QuotePrefix` / `QuoteSuffix` | Calaamadaha magacyada, sida `[` iyo `]` |
+| `RefreshSchema()` | Dib u akhri schema-ga markaad beddesho `SelectCommand` |
+| `DeriveParameters(cmd)` | Soo saar parameters-ka stored procedure |
 
-## 5. Importance in C# Projects
-These objects are useful in Windows Forms applications such as:
+## Isku dhaca xogta (concurrency)
 
-- Inventory Management System
-- Student Management System
-- Hospital Management System
-- Library Management System
+Haddii safka la beddelay ama la tirtiray kadib markaad akhriday, `Update` wuxuu tuuraa `DBConcurrencyException`.
 
-For example, in an Inventory Management System, SqlCommand can insert new products, update quantities, and delete records. SqlCommandBuilder can generate database update commands when working with a DataTable and SqlDataAdapter.
+```csharp
+builder.ConflictOption = ConflictOption.CompareAllSearchableValues; // default
 
-## 6. Conclusion
-SqlCommand and SqlCommandBuilder are important ADO.NET objects used in C# database programming. SqlCommand executes SQL statements directly, while SqlCommandBuilder automatically generates SQL commands for SqlDataAdapter. Both help developers manage database operations efficiently.
+try
+{
+    adapter.Update(table);
+}
+catch (DBConcurrencyException)
+{
+    Console.WriteLine("Xogta qof kale ayaa beddelay. Dib u soo akhri.");
+}
+```
+
+Ikhtiyaarada kale waa `CompareRowVersion` (wuxuu u baahan yahay column `rowversion`) iyo `OverwriteChanges` (wuxuu dul qoraa isbeddelka dadka kale).
+
+## Xaddidaadaha
+
+- Ma taageero `JOIN` ama xog ka timid tables badan.
+- Si toos ah dib uguma soo celiyo qiimaha identity ee safka cusub.
+- Waxay samaysaa query dheeraad ah oo lagu akhriyo schema-ga.
+- Haddii aad u baahan tahay logic adag ama waxqabad sare, qor amarradaada ama isticmaal stored procedures.
+
+## Amniga
+
+- Ha ku qorin password-ka koodhka dhexdiisa.
+- Ha ku darin input-ka isticmaalaha qoraalka SQL; isticmaal parameters.

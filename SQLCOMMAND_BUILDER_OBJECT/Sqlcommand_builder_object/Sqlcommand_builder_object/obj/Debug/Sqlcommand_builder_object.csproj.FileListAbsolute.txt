@@ -9,14 +9,3 @@ C:\Users\hp\Documents\c# programming1\Sqlcommand_builder_object\Sqlcommand_build
 C:\Users\hp\Documents\c# programming1\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.exe
 C:\Users\hp\Documents\c# programming1\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.pdb
 C:\Users\hp\Documents\c# programming1\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.exe.config
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\bin\Debug\Sqlcommand_builder_object.exe.config
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\bin\Debug\Sqlcommand_builder_object.exe
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\bin\Debug\Sqlcommand_builder_object.pdb
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.csproj.AssemblyReference.cache
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.exe.config
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.Form1.resources
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.Properties.Resources.resources
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.csproj.GenerateResource.cache
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.csproj.CoreCompileInputs.cache
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.exe
-C:\Users\hp\Documents\github C#\C sharp Practice\SQLCOMMAND_BUILDER_OBJECT\Sqlcommand_builder_object\Sqlcommand_builder_object\obj\Debug\Sqlcommand_builder_object.pdb
