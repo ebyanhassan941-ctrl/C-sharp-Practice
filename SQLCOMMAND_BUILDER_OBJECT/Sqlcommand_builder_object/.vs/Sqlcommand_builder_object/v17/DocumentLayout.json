@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\hp\\Documents\\c# programming1\\Sqlcommand_builder_object\\",
+  "WorkspaceRootPath": "C:\\Users\\hp\\Documents\\github C#\\C sharp Practice\\SQLCOMMAND_BUILDER_OBJECT\\Sqlcommand_builder_object\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|C:\\Users\\hp\\Documents\\c# programming1\\Sqlcommand_builder_object\\sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|solutionrelative:sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|C:\\Users\\hp\\Documents\\github C#\\C sharp Practice\\SQLCOMMAND_BUILDER_OBJECT\\Sqlcommand_builder_object\\sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|solutionrelative:sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|c:\\users\\hp\\documents\\c# programming1\\sqlcommand_builder_object\\sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|solutionrelative:sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|c:\\users\\hp\\documents\\github c#\\c sharp practice\\sqlcommand_builder_object\\sqlcommand_builder_object\\sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D25A629E-A7BE-406B-92A3-C9FFE89C35D6}|Sqlcommand_builder_object\\Sqlcommand_builder_object.csproj|solutionrelative:sqlcommand_builder_object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,24 +26,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\Documents\\c# programming1\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Documents\\github C#\\C sharp Practice\\SQLCOMMAND_BUILDER_OBJECT\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs",
               "RelativeDocumentMoniker": "Sqlcommand_builder_object\\Form1.cs",
-              "ToolTip": "C:\\Users\\hp\\Documents\\c# programming1\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\Documents\\github C#\\C sharp Practice\\SQLCOMMAND_BUILDER_OBJECT\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs",
               "RelativeToolTip": "Sqlcommand_builder_object\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAEcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T07:13:50.532Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\hp\\Documents\\c# programming1\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Documents\\github C#\\C sharp Practice\\SQLCOMMAND_BUILDER_OBJECT\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs",
               "RelativeDocumentMoniker": "Sqlcommand_builder_object\\Form1.cs",
-              "ToolTip": "C:\\Users\\hp\\Documents\\c# programming1\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\hp\\Documents\\github C#\\C sharp Practice\\SQLCOMMAND_BUILDER_OBJECT\\Sqlcommand_builder_object\\Sqlcommand_builder_object\\Form1.cs [Design]",
               "RelativeToolTip": "Sqlcommand_builder_object\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T06:03:04.635Z",

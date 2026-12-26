@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\bin\Debug\BankAcountManagementSystem.exe.config
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\bin\Debug\BankAcountManagementSystem.exe
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\bin\Debug\BankAcountManagementSystem.pdb
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.Form1.resources
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.Properties.Resources.resources
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.csproj.GenerateResource.cache
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.exe
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.pdb
+C:\Users\hp\Documents\c# programming1\BankAcountManagementSystem\BankAcountManagementSystem\obj\Debug\BankAcountManagementSystem.exe.config

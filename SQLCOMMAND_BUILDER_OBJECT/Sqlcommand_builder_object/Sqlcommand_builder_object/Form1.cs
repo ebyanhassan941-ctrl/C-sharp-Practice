@@ -15,7 +15,7 @@ namespace Sqlcommand_builder_object
     public partial class Form1 : Form
     {
         SqlConnection con = new SqlConnection(
-           @"Data Source=.;Initial Catalog=SchoolDB;Integrated Security=True"
+           @"Data Source=.\SQLEXPRESS;Initial Catalog=Universal;Integrated Security=True"
        );
 
         SqlDataAdapter da;
@@ -26,7 +26,7 @@ namespace Sqlcommand_builder_object
         {
             InitializeComponent();
             da = new SqlDataAdapter(
-                "SELECT * FROM Students", con);
+                "SELECT * FROM ardayda", con);
 
             ds = new DataSet();
 
@@ -35,38 +35,29 @@ namespace Sqlcommand_builder_object
 
         private void bttnSave_Click(object sender, EventArgs e)
         {
-            DataTable dt = ds.Tables["Students"];
+            DataTable dt = ds.Tables["ardayda"];
 
             if (dt == null)
             {
-                da.Fill(ds, "Students");
-                dt = ds.Tables["Students"];
+                da.Fill(ds, "ardayda");
+                dt = ds.Tables["ardayda"];
             }
 
             DataRow row = dt.NewRow();
 
-            row["StudentID"] = txtID.Text;
-            row["StudentName"] = txtName.Text;
-            row["Age"] = txtAge.Text;
-            row["Gender"] = txtGender.Text;
+            row["stdID"] = txtID.Text;
+            row["fullname"] = txtName.Text;
+            row["age"] = txtAge.Text;
+            row["gender"] = txtGender.Text;
 
             dt.Rows.Add(row);
 
-            da.Update(ds, "Students");
+            da.Update(ds, "ardayda");
 
             MessageBox.Show("Student Saved Successfully");
 
             dt.Clear();
-            da.Fill(ds, "Students");
-        }
-
-        private void bttnUpdate_Click(object sender, EventArgs e)
-        {
-            ds.Tables.Clear();
-
-            da.Fill(ds, "Students");
-
-            dgvStudents.DataSource = ds.Tables["Students"];
+            da.Fill(ds, "ardayda");
         }
 
         private void bttnDelete_Click(object sender, EventArgs e)
@@ -74,13 +65,32 @@ namespace Sqlcommand_builder_object
             SqlCommand cmd4 = new SqlCommand();
 
             cmd4.Connection = connectionString;
-            cmd4.CommandText = "DELETE FROM Students WHERE StudentID=@ID";
+            cmd4.CommandText = "DELETE FROM ardayda WHERE stdID=@stdID";
 
-            cmd4.Parameters.AddWithValue("@ID", 101);
-
+            cmd4.Parameters.AddWithValue("@stdID", 101);
+            con.Open();
             cmd4.ExecuteNonQuery();
+            MessageBox.Show("Student Deleted");
 
-            Console.WriteLine("Student Deleted");
+            con.Close();
+        }
+
+        private void bttnUpdate_Click_1(object sender, EventArgs e)
+        {
+            SqlCommand cmd4 = new SqlCommand();
+            cmd4.Connection = con;
+            ds.Tables.Clear();
+
+            da.Fill(ds, "ardayda");
+
+            dgvStudents.DataSource = ds.Tables["ardayda"];
+        }
+
+        private void bttnRead_Click(object sender, EventArgs e)
+        {
+            ds = new DataSet();
+            da.Fill(ds, "ardayda");
+            dgvStudents.DataSource = ds.Tables["ardayda"];
         }
     }
 }

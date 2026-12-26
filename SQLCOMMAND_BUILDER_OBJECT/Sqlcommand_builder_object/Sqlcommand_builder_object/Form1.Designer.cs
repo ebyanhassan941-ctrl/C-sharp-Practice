@@ -41,6 +41,7 @@
             this.bttnRead = new System.Windows.Forms.Button();
             this.bttnDelete = new System.Windows.Forms.Button();
             this.dgvStudents = new System.Windows.Forms.DataGridView();
+            this.bttnUpdate = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStudents)).BeginInit();
             this.SuspendLayout();
             // 
@@ -147,14 +148,14 @@
             this.bttnRead.TabIndex = 10;
             this.bttnRead.Text = "READ";
             this.bttnRead.UseVisualStyleBackColor = true;
-            this.bttnRead.Click += new System.EventHandler(this.bttnUpdate_Click);
+            this.bttnRead.Click += new System.EventHandler(this.bttnRead_Click);
             // 
             // bttnDelete
             // 
             this.bttnDelete.Font = new System.Drawing.Font("Quicksand", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bttnDelete.Location = new System.Drawing.Point(265, 556);
+            this.bttnDelete.Location = new System.Drawing.Point(530, 543);
             this.bttnDelete.Name = "bttnDelete";
-            this.bttnDelete.Size = new System.Drawing.Size(387, 72);
+            this.bttnDelete.Size = new System.Drawing.Size(333, 72);
             this.bttnDelete.TabIndex = 11;
             this.bttnDelete.Text = "Delete";
             this.bttnDelete.UseVisualStyleBackColor = true;
@@ -170,11 +171,23 @@
             this.dgvStudents.Size = new System.Drawing.Size(474, 501);
             this.dgvStudents.TabIndex = 13;
             // 
+            // bttnUpdate
+            // 
+            this.bttnUpdate.Font = new System.Drawing.Font("Quicksand", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bttnUpdate.Location = new System.Drawing.Point(58, 558);
+            this.bttnUpdate.Name = "bttnUpdate";
+            this.bttnUpdate.Size = new System.Drawing.Size(387, 57);
+            this.bttnUpdate.TabIndex = 15;
+            this.bttnUpdate.Text = "Update";
+            this.bttnUpdate.UseVisualStyleBackColor = true;
+            this.bttnUpdate.Click += new System.EventHandler(this.bttnUpdate_Click_1);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1385, 651);
+            this.Controls.Add(this.bttnUpdate);
             this.Controls.Add(this.dgvStudents);
             this.Controls.Add(this.bttnDelete);
             this.Controls.Add(this.bttnRead);
@@ -211,6 +224,7 @@
         private System.Windows.Forms.Button bttnRead;
         private System.Windows.Forms.Button bttnDelete;
         private System.Windows.Forms.DataGridView dgvStudents;
+        private System.Windows.Forms.Button bttnUpdate;
     }
 }
 
